@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GreenRoots - Gardening Made Simple</title>
+  <link rel="icon" type="image/png" href="garden_favicon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(to bottom, #f1f8e9, #e8f5e9);
+      color: #2e3d27;
+      text-align: center;
+    }
+
+    nav {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 2rem;
+      background: #a5d6a7;
+      padding: 12px 30px;
+      border-radius: 30px;
+      box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #2e7d32;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #1b5e20;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background-image: linear-gradient(rgba(85,139,47,0.5), rgba(27,94,32,0.6)),
+        url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1470&q=80');
+      background-size: cover;
+      background-position: center;
+      color: #e8f5e9;
+      text-shadow: 1px 1px 4px #000;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      font-weight: 800;
+      margin: 0;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      margin: 1rem 0 2rem;
+    }
+
+    .btn {
+      background: linear-gradient(45deg, #66bb6a, #388e3c);
+      color: white;
+      padding: 0.8rem 1.8rem;
+      border: none;
+      border-radius: 25px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #2e7d32;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 100px 20px 80px;
+      max-width: 1000px;
+      margin: 0 auto;
+      background: #f9fbe7;
+      scroll-margin-top: 100px;
+    }
+
+    section h2 {
+      font-size: 3rem;
+      color: #33691e;
+      margin-bottom: 1rem;
+    }
+
+    section p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: #4e342e;
+    }
+
+    .section-image {
+      max-width: 100%;
+      height: auto;
+      margin: 30px 0;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(102, 187, 106, 0.3);
+    }
+
+    footer {
+      background: #a5d6a7;
+      color: #1b5e20;
+      padding: 20px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#tips">Tips</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <div class="hero" id="home">
+    <h1>GreenRoots</h1>
+    <p>Cultivating Nature, One Garden at a Time</p>
+    <button class="btn">Start Gardening</button>
+  </div>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <h2>About Us</h2>
+    <img class="section-image" src="https://cdn.pixabay.com/photo/2023/06/22/07/13/soil-8080788_1280.jpg" alt="Gardening">
+    <p>
+      GreenRoots is your companion in creating the perfect garden. Whether you're a first-time gardener or a seasoned grower,
+      we provide expert guidance, eco-friendly methods, and daily inspiration for a sustainable and fulfilling gardening experience.
+    </p>
+  </section>
+
+  <!-- TIPS SECTION -->
+  <section id="tips">
+    <h2>Gardening Tips</h2>
+    <img class="section-image" src="https://cdn.pixabay.com/photo/2023/05/21/06/05/water-jet-8007873_1280.jpg" alt="Tips">
+    <p>
+      ✅ Choose native plants for easier maintenance<br>
+      ✅ Use compost to enrich soil naturally<br>
+      ✅ Water early in the morning to reduce evaporation<br>
+      ✅ Rotate crops to avoid soil fatigue
+    </p>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section id="gallery">
+    <h2>Garden Inspiration</h2>
+    <img class="section-image" src="https://cdn.pixabay.com/photo/2017/11/29/11/03/ecology-2985781_1280.jpg" alt="Beautiful Garden">
+    <p>
+      Explore how others transformed their spaces into lush green sanctuaries. Whether it's balcony gardening, backyard vegetable patches, or flower beds — GreenRoots celebrates all.
+    </p>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>
+      🌱 Email: <a href="mailto:not in use" style="color:#388e3c;">Not In Use</a><br>
+      📸 Instagram: <a href="not in use" style="color:#1b5e20;">Not In Use</a><br>
+      📍 Location: Anywhere nature grows 🌍
+    </p>
+  </section>
+
+  <footer>
+    © 2025 GreenRoots. Grow with Love 🌿
+  </footer>
+
+</body>
+</html>
